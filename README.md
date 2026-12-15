@@ -136,3 +136,13 @@ The main goals of InvenTrack are:
 
 ---
 
+## Team Members
+
+This project was developed as a group project by the following team members:
+
+| No. | Name | GitHub Profile |
+|---|---|---|
+| 01 | Member 1 | [@username](https://github.com/username) |
+| 02 | Member 2 | [@username](https://github.com/username) |
+| 03 | Member 3 | [@username](https://github.com/username) |
+| 04 | Member 4 | [@username](https://github.com/username) |
