@@ -135,8 +135,8 @@ The main goals of InvenTrack are:
 * Visualize inventory data
 
 ---
-## 👨‍💻 Author
+//## 👨‍💻 Author
 
-**Kalhara Nonis**
+//**Kalhara Nonis**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/kalhara-nonis/)
+//[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/kalhara-nonis/)
